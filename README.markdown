@@ -26,9 +26,7 @@ This project is a 3D solar system simulation built with Three.js, featuring the 
    - Click "Pause/Resume" to control animation.
    - Click "Toggle Theme" for dark/light mode.
 
-## Dependencies
-- **Three.js**: Loaded via CDN (`https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js`).
-- No additional installations required.
+
 
 ## File Structure
 - `index.html`: Main HTML file with structure and links to CSS and JavaScript.
@@ -60,9 +58,4 @@ To create the demo video (2–3 minutes):
 - Orbital paths use `Math.cos` and `Math.sin` for elliptical motion.
 - Canvas resizes dynamically with `window.addEventListener('resize')`.
 
-## Troubleshooting
-- **Blank Canvas**: Ensure all files are served correctly and check the browser console for errors (e.g., missing `styles.css` or `script.js`).
-- **Performance Issues**: Test on a modern browser (Chrome, Firefox, Edge) with hardware acceleration enabled.
-- **Mobile Issues**: Verify the viewport meta tag in `index.html` for responsiveness.
 
-For any questions, refer to the Three.js documentation or contact the assignment coordinator.
