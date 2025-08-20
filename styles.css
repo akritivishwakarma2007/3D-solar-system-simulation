@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.3s, color 0.3s;
+}
+#canvas-container {
+    width: 100vw;
+    height: 70vh;
+}
+#controls {
+    padding: 10px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    box-sizing: border-box;
+}
+.planet-control {
+    margin: 5px 0;
+    display: flex;
+    align-items: center;
+}
+.planet-control label {
+    width: 80px;
+}
+input[type="range"] {
+    width: 150px;
+    margin-right: 10px;
+}
+#pause-resume, #theme-toggle {
+    padding: 5px 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+.light-mode {
+    background-color: #f0f0f0;
+    color: #000;
+}
+.light-mode #controls {
+    background: rgba(255, 255, 255, 0.7);
+}
+@media (max-width: 600px) {
+    input[type="range"] {
+        width: 100px;
+    }
+    .planet-control label {
+        width: 60px;
+        font-size: 14px;
+    }
+}
